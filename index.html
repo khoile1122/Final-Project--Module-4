@@ -12,8 +12,10 @@
   <script src="index.js"></script>
 </head>
 <body>
+ 
     <section id="landing">
-        <nav>
+        <div class="overlay">
+        
             <div class="row nav__row">
                 <div class="nav__logo">
                     <img class="nav__logo--img" src="./assets/Kerfin7-NEA-2191.jpg" alt="logo">
@@ -25,18 +27,35 @@
                         <a href="#" class="nav__link nav__link--primary">Contact</a>
                     </ul>               
             </div>          
-        </nav>
-    </section>
-
     <header class="header__description">
         <h1>Browse our Movies</h1>
         <div class="input-wrap"> 
-            <input type="text" class="header__search--input" placeholder="Search by Make, Model or Keyword">
+            <input type="text" class="header__search--input" placeholder="Search by Title, Rated, Genre or Actors">
             <i class="fas fa-search"></i>
-        </div>
-        
+        </div>  
     </header>
-    
+        </div>
+    </section>  
+
+<main id="movies__main">
+    <section id="Search">
+        <div class="container">
+            <div class="row">
+                <h2 class="section__title movies__header--title">
+                    All <span class="purple">Movies</span>
+                </h2>
+                <select id="filter">
+                    <option value="" disabled selected>sort</option>
+                    <option value="Title"></option>
+                    <option value="Rated"></option>
+                    <option value="Genre"></option>
+                    <option value="Actors"></option>
+
+                </select>
+            </div>
+        </div>
+    </section>
+</main>
     
 </body>
 </html>
