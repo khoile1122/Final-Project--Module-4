@@ -8,7 +8,7 @@
   <title>Final Project Module 4</title>
   <link rel="stylesheet" href="styles.css">
   <script src="https://kit.fontawesome.com/eabd678fcf.js" crossorigin="anonymous"></script>
-  <script src="https://kit.fontawesome.com/c8e4d183c2.js" crossorigin="anonymous"></script>
+  
   <script src="index.js"></script>
 </head>
 <body>
@@ -38,22 +38,81 @@
     </section>  
 
 <main id="movies__main">
-    <section id="Search">
+    <section id="search">
         <div class="container">
             <div class="row">
-                <h2 class="section__title movies__header--title">
-                    All <span class="purple">Movies</span>
-                </h2>
-                <select id="filter">
-                    <option value="" disabled selected>sort</option>
-                    <option value="Title"></option>
-                    <option value="Rated"></option>
-                    <option value="Genre"></option>
-                    <option value="Actors"></option>
-
-                </select>
+                <div class="movies__header">
+                    <h2 class="section__title movies__header--title">
+                        All <span></span>Search Results: </span>
+                    </h2>
+                    <select id="filter">
+                        <option value="" disabled selected>Sort</option>
+                        <option value="Rated">Rated</option>
+                        <option value="Year">Year</option>
+                        <option value="Actors">Actors</option>
+                    </select>
+                </div>   
             </div>
         </div>
+
+            <div class="movie__browse">
+                <div class="movies">
+                    <figure class="movie__img--wrapper">
+                        <img class="movie__post" src="https://m.media-amazon.com/images/M/MV5BNWE5MGI3MDctMmU5Ni00YzI2LWEzMTQtZGIyZDA5MzQzNDBhXkEyXkFqcGc@._V1_SX300.jpg">
+                    </figure> 
+                    <div class="movie__title">GUARDIANS of the GALAXY VOL.2</div> 
+                    <div class="movie__year">Year: 2017</div> 
+                    <div class="movie__rate">Rated: PG-13</div> 
+                    <div class="movie__actor">Actors: Chris Pratt, Zoe Saldana, Dave Bautista</div>
+                </div>
+                <div class="movies">
+                    <figure class="movie__img--wrapper">
+                        <img class="movie__post" src="https://m.media-amazon.com/images/M/MV5BZGRiMDE1NTMtMThmZS00YjE4LWI1ODQtNjRkZGZlOTg2MGE1XkEyXkFqcGc@._V1_SX300.jpg">
+                    </figure> 
+                    <div class="movie__title">The Fast and the Furious</div> 
+                    <div class="movie__year">Year: 2001</div> 
+                    <div class="movie__rate">Rated: PG-13</div> 
+                    <div class="movie__actor">Actors: Paul Walker, Brian O'Conner, Vin Diesel</div>
+                </div>       
+                <div class="movies">
+                    <figure class="movie__img--wrapper">
+                        <img class="movie__post" src="https://m.media-amazon.com/images/M/MV5BMWEzMmIzMGUtMWNlZC00N2U4LTljYTAtZjBhMmNjMzhhZjk2XkEyXkFqcGc@._V1_SX300.jpg">
+                    </figure> 
+                    <div class="movie__title">Asian Comedian Destroy America!</div> 
+                    <div class="movie__year">Year: 2019</div> 
+                    <div class="movie__rate">Rated: TV-MA</div> 
+                    <div class="movie__actor">Actors: Ronny Chieng</div>
+                </div>       
+                <div class="movies">
+                    <figure class="movie__img--wrapper">
+                        <img class="movie__post" src="https://m.media-amazon.com/images/M/MV5BZGU2NWQyY2ItY2JiZS00ZDJhLWI0NDQtNjMyNWU3MDA1NTgzXkEyXkFqcGc@._V1_SX300.jpg">
+                    </figure> 
+                    <div class="movie__title">Last Action Hero</div> 
+                    <div class="movie__year">Year: 1993</div> 
+                    <div class="movie__rate">Rated: PG-13</div> 
+                    <div class="movie__actor">Actors: Arnold Schwarzenegger, F. Murray Abraham, Art Carney</div>
+                </div>       
+                <div class="movies">
+                    <figure class="movie__img--wrapper">
+                        <img class="movie__post" src="https://m.media-amazon.com/images/M/MV5BNWQ3NzE1MTQtOGNjYy00Zjg0LWIyMmQtNDAxN2VlODdiMjc4XkEyXkFqcGc@._V1_SX300.jpg">
+                    </figure> 
+                    <div class="movie__title">Romantic Killer</div> 
+                    <div class="movie__year">Year: 2022</div> 
+                    <div class="movie__rate">Rated: TV-14</div> 
+                    <div class="movie__actor">Actors: Rie Takahashi, Mikako Komatsu</div>
+                </div>       
+                <div class="movies">
+                    <figure class="movie__img--wrapper">
+                        <img class="movie__post" src="https://m.media-amazon.com/images/M/MV5BYjVhNjMzZDItMjNkNS00MmM5LWE0MDktZjA2MjJiMDQyMWNhXkEyXkFqcGc@._V1_SX300.jpg">
+                    </figure> 
+                    <div class="movie__title">The Lover</div> 
+                    <div class="movie__year">Year: 1992</div> 
+                    <div class="movie__rate">Rated: R</div> 
+                    <div class="movie__actor">Actors: Jane March, Tony Ka Fai Leung, Jeanne Moreau</div>
+                </div>       
+            </div>
+        
+        
     </section>
 </main>
     
