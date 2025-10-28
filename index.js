@@ -16,9 +16,9 @@
 
 
 async function main() {
-    const users = await fetch("https://www.omdbapi.com/?apikey=c8c2f7b&s=Actors")
-    const userData = await users.json();
-    console.log(userData);
+    const movies = await fetch("https://www.omdbapi.com/?apikey=c8c2f7b&s=fast")
+    const moviesData = await movies.json();
+    console.log(moviesData);
 }
 
 main();
