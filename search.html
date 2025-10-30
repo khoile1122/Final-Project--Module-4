@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css">
+  <title>API Search</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/eabd678fcf.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+
+<body>
+    <div class="container">
+        <h1>API Search</h1>
+        <input type="text" id="searchInput" placeholder="Search...">
+        <button id="searchButton"><i class="fas fa-search"></i></button>
+
+        <div class="sort-options">
+            <label for="sortSelect">Sort by:</label>
+            <select id="sortSelect">
+                <option value="default">Default</option>
+                <option value="nameAsc">Name (A-Z)</option>
+                <option value="nameDesc">Name (Z-A)</option>
+                <!-- Add more sorting options based on your API data -->
+            </select>
+        </div>
+
+        <div id="resultsContainer">
+            <!-- Results will be displayed here -->
+        </div>
+    </div>
+    
+</body>
+</html>
